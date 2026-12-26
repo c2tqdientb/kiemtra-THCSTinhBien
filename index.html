@@ -1874,11 +1874,11 @@ table.data-tbl td.v946-nowrap {
         <div style="background:#ecfdf5;border:1px solid #a7f3d0;border-radius:9px;padding:8px 11px;font-size:12px;color:#065f46;margin-bottom:12px">
           🎓 <b>Phân hệ Học sinh:</b> Đăng nhập bằng tài khoản lớp của em để làm bài thi Online, xem bài giảng E-Learning và theo dõi điểm số.
         </div>
-        <form id="v972StuLoginForm" method="post" action="javascript:void(0)" autocomplete="on" onsubmit="v90SubmitStudentGateLogin();return false;">
+        <form id="v972StuLoginForm" method="post" action="#" novalidate autocomplete="on" onsubmit="if(event&&event.preventDefault)event.preventDefault();if(typeof v90SubmitStudentGateLogin==='function')v90SubmitStudentGateLogin();return false;">
           <label class="lbl" for="v90StuUser">Tên đăng nhập Học sinh</label>
-          <input id="v90StuUser" name="username" autocomplete="username" class="inp v111-inp" placeholder="VD: buithianan (họ tên viết liền không dấu)" style="margin-bottom:11px">
+          <input id="v90StuUser" name="username" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" inputmode="text" class="inp v111-inp" placeholder="VD: buithianan (họ tên viết liền không dấu)" style="margin-bottom:11px">
           <label class="lbl" for="v90StuPass">Mật khẩu Học sinh</label>
-          <div class="v904-pw-wrap" style="margin-bottom:10px"><input id="v90StuPass" name="password" type="password" autocomplete="current-password" class="inp v111-inp" placeholder="Nhập mật khẩu lớp (mặc định: Tinhbien@2026)"><button type="button" class="v904-pw-eye" onclick="v904TogglePw('v90StuPass',this)" title="Hiện / Ẩn mật khẩu" aria-label="Hiện hoặc ẩn mật khẩu">👁️</button></div>
+          <div class="v904-pw-wrap" style="margin-bottom:10px"><input id="v90StuPass" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" class="inp v111-inp" placeholder="Nhập mật khẩu lớp (mặc định: Tinhbien@2026)"><button type="button" class="v904-pw-eye" onclick="v904TogglePw('v90StuPass',this)" title="Hiện / Ẩn mật khẩu" aria-label="Hiện hoặc ẩn mật khẩu">👁️</button></div>
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px">
             <label style="display:flex;align-items:center;gap:6px;font-size:12.5px;cursor:pointer;color:#334155">
               <input type="checkbox" id="v90StuRem" checked> Ghi nhớ tài khoản &amp; mật khẩu
@@ -1897,9 +1897,9 @@ table.data-tbl td.v946-nowrap {
         <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:9px;padding:8px 11px;font-size:12px;color:#1e3a8a;margin-bottom:12px">
           🛡️ <b>Phân hệ Giáo viên &amp; Quản trị viên:</b> Đăng nhập bằng tài khoản được cấp hoặc gửi đăng ký mới để Admin xét duyệt.
         </div>
-        <form id="v972StaffLoginForm" method="post" action="javascript:void(0)" autocomplete="on" onsubmit="v90SubmitStaffLogin();return false;">
+        <form id="v972StaffLoginForm" method="post" action="#" novalidate autocomplete="on" onsubmit="if(event&&event.preventDefault)event.preventDefault();if(typeof v90SubmitStaffLogin==='function')v90SubmitStaffLogin();return false;">
           <label class="lbl" for="v90StaffUser">Tên đăng nhập Giáo viên / Admin</label>
-          <input id="v90StaffUser" name="username" autocomplete="username" class="inp v111-inp" placeholder="VD: admin_thcstinhbien hoặc tài khoản GV được cấp" style="margin-bottom:11px">
+          <input id="v90StaffUser" name="username" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" class="inp v111-inp" placeholder="VD: admin_thcstinhbien hoặc tài khoản GV được cấp" style="margin-bottom:11px">
           <label class="lbl" for="v90StaffPass">Mật khẩu (Bảo mật SHA-256)</label>
           <div class="v904-pw-wrap" style="margin-bottom:10px"><input id="v90StaffPass" name="password" type="password" autocomplete="current-password" class="inp v111-inp" placeholder="Nhập mật khẩu..."><button type="button" class="v904-pw-eye" onclick="v904TogglePw('v90StaffPass',this)" title="Hiện / Ẩn mật khẩu" aria-label="Hiện hoặc ẩn mật khẩu">👁️</button></div>
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:10px">
@@ -1930,7 +1930,7 @@ table.data-tbl td.v946-nowrap {
         <div class="v111-ftr-brand">MaTran<span style="color:#f59e0b">Pro</span></div>
         <div class="v111-ftr-meta">
           <div><b>GV: Trần Quang Diễn</b> – Trường THCS Tịnh Biên (An Giang)</div>
-          <div>© 2026 MaTranPro · Hệ thống Khảo thí &amp; Dạy học Trực tuyến · <b style="color:#0f766e">V13.8.5 (26/12/2026)</b></div>
+          <div>© 2026 MaTranPro · Hệ thống Khảo thí &amp; Dạy học Trực tuyến · <b style="color:#0f766e">V13.8.6 (26/12/2026)</b></div>
         </div>
       </div>
       <div class="v111-ftr-hotline">
@@ -1977,7 +1977,7 @@ table.data-tbl td.v946-nowrap {
             <text x="51" y="25" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="900" fill="#1d4ed8">EN</text>
           </svg>
           <span style="font-weight:900;letter-spacing:-0.3px">MaTran<span style="color:#fde047">Pro</span></span>
-          <button type="button" id="v1381VerPill" class="v1381-ver-pill" onclick="v1381OpenVersionCheckModal()" title="Bấm để kiểm tra phiên bản Offline / Web &amp; đồng bộ Apps Script mới nhất">V13.8.5</button>
+          <button type="button" id="v1381VerPill" class="v1381-ver-pill" onclick="v1381OpenVersionCheckModal()" title="Bấm để kiểm tra phiên bản Offline / Web &amp; đồng bộ Apps Script mới nhất">V13.8.6</button>
         </span>
         <button class="hdr-btn v973-bell-btn" id="btnV972NotifBell" onclick="v972OpenNotifModal()" title="Thông báo: Duyệt đăng ký tài khoản GV/HS &amp; Phản hồi khiếu nại điểm của Học sinh">
           🔔 <span class="v973-bell-txt">Thông báo</span>
@@ -2047,7 +2047,7 @@ table.data-tbl td.v946-nowrap {
         <span class="v137-sb-logo">M</span>
         <div>
           <div class="v137-sb-title">MaTranPro</div>
-          <div class="v137-sb-sub">Khảo thí CV 7991 · <b style="color:#fde047">V13.8.5</b></div>
+          <div class="v137-sb-sub">Khảo thí CV 7991 · <b style="color:#fde047">V13.8.6</b></div>
         </div>
       </div>
       <button class="btn btn-xs" id="v80SbPinBtn" onclick="cycleV80SidebarPin()" title="Chuyển chế độ: Đầy đủ → Thu gọn icon → Ẩn hẳn">◀ Thu gọn</button>
@@ -38880,7 +38880,7 @@ function v944ExtractNumericTokens(str) {
   s = s.replace(/(\d),(\d)/g, '$1.$2');
   var toks = [];
   // Match fractions first, then standalone signed numbers (avoiding sticking digits)
-  var re = /(?<![A-Za-z0-9_.])([-+]?\d+(?:\.\d+)?\s*\/\s*[-+]?\d+(?:\.\d+)?|[-+]?\d+(?:\.\d+)?)(?![A-Za-z0-9_.])/g;
+  var re = /(?:^|[^A-Za-z0-9_.])([-+]?\d+(?:\.\d+)?\s*\/\s*[-+]?\d+(?:\.\d+)?|[-+]?\d+(?:\.\d+)?)(?![A-Za-z0-9_.])/g;
   var m;
   while ((m = re.exec(s)) !== null) {
     var rawTok = m[1].replace(/\s+/g, '');
@@ -51726,8 +51726,8 @@ window.__V112_AUDIO_LIBRARY__ = [{"id":"qe6_031","grade":6,"semester":"HK1","uni
     s = s.replace(/(\d)\s*,\s*(\d)/g, '$1.$2');
     // Remove thousand-separator dots only when pattern is d.ddd and followed by non-digit (avoid breaking 1.25)
     // Strip Vietnamese & SI units whether ATTACHED right after a digit (9.6m, 13cm, 1884cm^2, 45km/h) OR SPACED!
-    var unitRe = /(?:(?<=\d)|(?<=[\s(\[]))\s*(?:km\s*\/\s*h|m\s*\/\s*s|cm\s*\/\s*s|mm|cm|dm|km|dam|hm|ha|m|kg|mg|g|ml|l[ií]t|l|gi[oờ]|ph[uú]t|ph|gi[aâ]y|h|p|s|đ[oộ]\s*c|đ[oộ]|%|vnđ|đ[oồ]ng|ng[aà]n|ngh[iì]n|tri[eệ]u|t[iỉỷ]|đvđd|đvdt|đvtt|rad|tu[oổ]i|ng[aà]y|th[aá]ng|n[aă]m|c[aá]i|chi[eế]c|quy[eể]n|vi[eê]n|h[oọ]c\s*sinh|hs|em|ng[uư][oờ]i|t[oổ]|qu[aả]|c[aâ]y|b[aạ]n|xe|l[aầ]n|t[aấ]n|t[aạ]|y[eế]n|đ)\s*(?:\^\s*\{?\s*[23]\s*\}?|[23]|²|³)?(?=$|[\s.,;)\]}!?\/]|$)/gi;
-    s = s.replace(unitRe, ' ');
+    var unitRe = /(\d|[\s(\[])\s*(?:km\s*\/\s*h|m\s*\/\s*s|cm\s*\/\s*s|mm|cm|dm|km|dam|hm|ha|m|kg|mg|g|ml|l[ií]t|l|gi[oờ]|ph[uú]t|ph|gi[aâ]y|h|p|s|đ[oộ]\s*c|đ[oộ]|%|vnđ|đ[oồ]ng|ng[aà]n|ngh[iì]n|tri[eệ]u|t[iỉỷ]|đvđd|đvdt|đvtt|rad|tu[oổ]i|ng[aà]y|th[aá]ng|n[aă]m|c[aá]i|chi[eế]c|quy[eể]n|vi[eê]n|h[oọ]c\s*sinh|hs|em|ng[uư][oờ]i|t[oổ]|qu[aả]|c[aâ]y|b[aạ]n|xe|l[aầ]n|t[aấ]n|t[aạ]|y[eế]n|đ)\s*(?:\^\s*\{?\s*[23]\s*\}?|[23]|²|³)?(?=$|[\s.,;)\]}!?\/]|$)/gi;
+    s = s.replace(unitRe, '$1 ');
     // Also strip spelled-out Vietnamese units
     s = s.replace(/(?:xen[\s-]*ti[\s-]*m[eé]t|đ[eề][\s-]*xi[\s-]*m[eé]t|mi[\s-]*li[\s-]*m[eé]t|ki[\s-]*l[oô][\s-]*m[eé]t|m[eé]t)\s*(?:vu[oô]ng|kh[oố]i)?/gi, ' ');
     // Strip trailing isolated single-letter unit attached directly to a number when preceded by '=' or standalone (e.g. 9.6m -> 9.6, 13cm -> 13)
@@ -51738,7 +51738,7 @@ window.__V112_AUDIO_LIBRARY__ = [{"id":"qe6_031","grade":6,"semester":"HK1","uni
   window.v944ExtractNumericTokens = function(str) {
     var s = v113StripUnitsAndNormalize(str);
     var toks = [];
-    var re = /(?<![A-Za-z0-9_.])([-+]?\d+(?:\.\d+)?\s*\/\s*[-+]?\d+(?:\.\d+)?|[-+]?\d+(?:\.\d+)?)(?![A-Za-z0-9_.])/g;
+    var re = /(?:^|[^A-Za-z0-9_.])([-+]?\d+(?:\.\d+)?\s*\/\s*[-+]?\d+(?:\.\d+)?|[-+]?\d+(?:\.\d+)?)(?![A-Za-z0-9_.])/g;
     var m;
     while ((m = re.exec(s)) !== null) {
       var rawTok = m[1].replace(/\s+/g, '');
@@ -69434,8 +69434,8 @@ window.__V112_AUDIO_LIBRARY__ = [{"id":"qe6_031","grade":6,"semester":"HK1","uni
     // Normalize decimal commas between digits (e.g. 9,6 -> 9.6)
     s = s.replace(/(\d)\s*,\s*(\d)/g, '$1.$2');
     // Strip units with optional ^2/^3/²/³ whether attached or spaced
-    var unitRe = /(?:(?<=\d)|(?<=[\s(\[]))\s*(?:km\s*\/\s*h|m\s*\/\s*s|cm\s*\/\s*s|mm|cm|dm|km|dam|hm|ha|m|kg|mg|g|ml|l[ií]t|l|gi[oờ]|ph[uú]t|ph|gi[aâ]y|h|p|s|đ[oộ]\s*c|đ[oộ]|%|ph[aầ]n\s*tr[aă]m|vnđ|đ[oồ]ng|ng[aà]n\s*đ[oồ]ng|ngh[iì]n\s*đ[oồ]ng|tri[eệ]u\s*đ[oồ]ng|ng[aà]n|ngh[iì]n|tri[eệ]u|t[iỉỷ]|đvđd|đvdt|đvtt|rad|tu[oổ]i|ng[aà]y|th[aá]ng|n[aă]m|c[aá]i|chi[eế]c|quy[eể]n|vi[eê]n|h[oọ]c\s*sinh|hs|em|ng[uư][oờ]i|t[oổ]|qu[aả]|c[aâ]y|b[aạ]n|xe|l[aầ]n|t[aấ]n|t[aạ]|y[eế]n|s[aả]n\s*ph[aẩ]m|h[oộ]p|th[uù]ng|b[oộ]|đ)\s*(?:\^\s*\{?\s*[23]\s*\}?|[23]|²|³)?(?=$|[\s.,;)\]}!?\/])/gi;
-    s = s.replace(unitRe, ' ');
+    var unitRe = /(\d|[\s(\[])\s*(?:km\s*\/\s*h|m\s*\/\s*s|cm\s*\/\s*s|mm|cm|dm|km|dam|hm|ha|m|kg|mg|g|ml|l[ií]t|l|gi[oờ]|ph[uú]t|ph|gi[aâ]y|h|p|s|đ[oộ]\s*c|đ[oộ]|%|ph[aầ]n\s*tr[aă]m|vnđ|đ[oồ]ng|ng[aà]n\s*đ[oồ]ng|ngh[iì]n\s*đ[oồ]ng|tri[eệ]u\s*đ[oồ]ng|ng[aà]n|ngh[iì]n|tri[eệ]u|t[iỉỷ]|đvđd|đvdt|đvtt|rad|tu[oổ]i|ng[aà]y|th[aá]ng|n[aă]m|c[aá]i|chi[eế]c|quy[eể]n|vi[eê]n|h[oọ]c\s*sinh|hs|em|ng[uư][oờ]i|t[oổ]|qu[aả]|c[aâ]y|b[aạ]n|xe|l[aầ]n|t[aấ]n|t[aạ]|y[eế]n|s[aả]n\s*ph[aẩ]m|h[oộ]p|th[uù]ng|b[oộ]|đ)\s*(?:\^\s*\{?\s*[23]\s*\}?|[23]|²|³)?(?=$|[\s.,;)\]}!?\/])/gi;
+    s = s.replace(unitRe, '$1 ');
     s = s.replace(/(?:xen[\s-]*ti[\s-]*m[eé]t|đ[eề][\s-]*xi[\s-]*m[eé]t|mi[\s-]*li[\s-]*m[eé]t|ki[\s-]*l[oô][\s-]*m[eé]t|m[eé]t)\s*(?:vu[oô]ng|kh[oố]i)?/gi, ' ');
     s = s.replace(/(\d+(?:\.\d+)?)(?:\s*(?:cm|mm|dm|km|ha|kg|mg|ml|ph|hs|m|g|l|h|s|p|đ|%)\s*(?:\^?[23]|²|³)?)(?=$|[\s;,)\]}!?])/gi, '$1 ');
     return s;
@@ -69444,7 +69444,7 @@ window.__V112_AUDIO_LIBRARY__ = [{"id":"qe6_031","grade":6,"semester":"HK1","uni
   window.v131ExtractNumsSmart = function(str) {
     var s = window.v131StripUnitsSmart(str);
     var toks = [];
-    var re = /(?<![A-Za-z0-9_.])([-+]?\d+(?:\.\d+)?\s*\/\s*[-+]?\d+(?:\.\d+)?|[-+]?\d+(?:\.\d+)?)(?![A-Za-z0-9_.])/g;
+    var re = /(?:^|[^A-Za-z0-9_.])([-+]?\d+(?:\.\d+)?\s*\/\s*[-+]?\d+(?:\.\d+)?|[-+]?\d+(?:\.\d+)?)(?![A-Za-z0-9_.])/g;
     var m;
     while ((m = re.exec(s)) !== null) {
       var rawTok = m[1].replace(/\s+/g, '');
@@ -79570,7 +79570,7 @@ body:not(.v137-view-teacher) .v1375-teacher-only-api {
    MATRANPRO CV 7991 — V13.8.1 SINGLE-ROW POLISH & UPDATE VERIFICATION ENGINE
    ============================================================================ */
 (function initMaTranProV1381() {
-  window.MATRANPRO_UI_VERSION = 'V13.8.5 FULL';
+  window.MATRANPRO_UI_VERSION = 'V13.8.6 FULL';
   window.MATRANPRO_BUILD_DATE = '26/12/2026';
   window.MATRANPRO_REQUIRED_GAS_CAPS = ['personal_api', 'author_api_routing', 'virtual_class', 'public_exam', 'student_code_sync', 'essay_image_proxy', 'graded_essay_annotations', 'ai_essay_annotations', 'typed_essay_annotations'];
 
@@ -79637,7 +79637,7 @@ body:not(.v137-view-teacher) .v1375-teacher-only-api {
         var jb = await rb.json();
         if (jb && jb.ok) {
           var bVer = String(jb.version || '');
-          var bOk = (bVer === '13.8.5' || bVer === '13.8.4');
+          var bOk = (bVer === '13.8.6' || bVer === '13.8.5');
           bridgeHtml = (bOk ? '<span style="color:#059669;font-weight:800">✅ Đã khớp (' + _esc(bVer) + ')</span>' : '<span style="color:#b45309;font-weight:800">⚠️ Bridge bản cũ (' + _esc(bVer) + ') — chạy lại 01_CAI_DAT_1CLICK</span>');
         }
       } catch (e) {
@@ -79687,7 +79687,7 @@ body:not(.v137-view-teacher) .v1375-teacher-only-api {
       + '<div style="font-size:12px;color:#78350f;font-weight:700">3. MÁY CHỦ GOOGLE APPS SCRIPT (ONLINE HUB)</div>'
       + '<div style="margin-top:3px">' + gasHtml + '</div>'
       + '</div>'
-      + '<div style="font-size:12px;color:#475569">💡 <b>Mẹo kiểm chứng nâng cấp:</b> Sau mỗi lần cài bản mới hoặc đẩy <code>index.html</code> lên GitHub, thầy chỉ cần nhìn nhãn <b>V13.8.5</b> ngay cạnh logo <b>MaTranPro</b> (và bấm vào đó để kiểm tra đồng bộ Apps Script). Nếu trên Web chưa đổi số mới, bấm nút <b>🔄 Xóa Cache &amp; Tải lại</b> bên dưới.</div>'
+      + '<div style="font-size:12px;color:#475569">💡 <b>Mẹo kiểm chứng nâng cấp:</b> Sau mỗi lần cài bản mới hoặc đẩy <code>index.html</code> lên GitHub, thầy chỉ cần nhìn nhãn <b>V13.8.6</b> ngay cạnh logo <b>MaTranPro</b> (và bấm vào đó để kiểm tra đồng bộ Apps Script). Nếu trên Web chưa đổi số mới, bấm nút <b>🔄 Xóa Cache &amp; Tải lại</b> bên dưới.</div>'
       + '</div>';
   };
 
@@ -82898,6 +82898,213 @@ body:not(.v137-view-teacher) .v1375-teacher-only-api {
       }
       return cnt;
     };
+  }
+})();
+</script>
+
+
+
+<style id="v1386IosSafariFixCss">
+/* Prevent iOS Safari / Zalo WKWebView auto-zoom when tapping login inputs (<16px triggers iOS zoom!) */
+@media (max-width: 900px) {
+  #v90AuthGate input.inp,
+  #v90AuthGate input.v111-inp,
+  #v90AuthGate select,
+  #studentPortalOverlay input.inp,
+  #studentPortalOverlay textarea {
+    font-size: 16px !important;
+  }
+  #v90AuthGate .v111-submit-stu,
+  #v90AuthGate .v111-submit-staff {
+    min-height: 46px !important;
+    touch-action: manipulation !important;
+    -webkit-tap-highlight-color: rgba(13, 148, 136, 0.25);
+  }
+}
+.v1386-ios-zalo-tip {
+  background: #fffbeb;
+  border: 1.5px solid #f59e0b;
+  border-radius: 9px;
+  padding: 8px 10px;
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.48;
+  color: #78350f;
+}
+</style>
+
+<script id="v1386IosSafariAndZaloCompatScript">
+/* ============================================================================
+   MATRANPRO CV 7991 — V13.8.6 iOS SAFARI & ZALO WKWEBVIEW LOGIN HARDENING
+   1. Zero-lookbehind core script -> boots 100% on iPhone 6s/7/8/X/11-16 (iOS 13 -> iOS 18+)
+   2. Safe localStorage wrapper (never crashes in iOS Private Browsing / Zalo WKWebView quota limits)
+   3. Fast single-roundtrip student login with immediate loading indicator & 12s timeout protection
+   4. Eliminates iOS keyboard auto-capitalize / invisible space / trailing newline paste issues
+   5. Helpful Safari tip banner when opened inside iOS Zalo/Messenger/Facebook in-app browser
+   ============================================================================ */
+(function initMaTranProV1386IosCompat() {
+  var _memStore = {};
+  // 1. Protect localStorage.setItem / removeItem on iOS Private Mode & restricted WKWebViews
+  try {
+    localStorage.setItem('__mtp_ios_test__', '1');
+    localStorage.removeItem('__mtp_ios_test__');
+  } catch (eStorage) {
+    try {
+      var _origSet = Storage.prototype.setItem;
+      var _origGet = Storage.prototype.getItem;
+      var _origRem = Storage.prototype.removeItem;
+      Storage.prototype.setItem = function(k, v) {
+        try { return _origSet.call(this, k, v); } catch (e) { _memStore[String(k)] = String(v); }
+      };
+      Storage.prototype.getItem = function(k) {
+        try { var r = _origGet.call(this, k); return r !== null ? r : (_memStore[String(k)] !== undefined ? _memStore[String(k)] : null); }
+        catch (e) { return _memStore[String(k)] !== undefined ? _memStore[String(k)] : null; }
+      };
+      Storage.prototype.removeItem = function(k) {
+        try { return _origRem.call(this, k); } catch (e) { delete _memStore[String(k)]; }
+      };
+    } catch (ePatch) {}
+  }
+
+  // 2. Helper: clean invisible Unicode spaces / zero-width chars pasted from Zalo on iOS
+  function _cleanIosInput(str, isPass) {
+    var s = String(str == null ? '' : str).replace(/[\u200B-\u200D\uFEFF\u00A0]/g, isPass ? '' : ' ');
+    return isPass ? s.trim() : s.trim();
+  }
+
+  function _fetchJsonTimeout(url, opts, timeoutMs) {
+    var ms = timeoutMs || 12000;
+    if (typeof AbortController === 'function') {
+      var ctrl = new AbortController();
+      var tid = setTimeout(function() { try { ctrl.abort(); } catch (e) {} }, ms);
+      var merged = Object.assign({ redirect: 'follow', signal: ctrl.signal }, opts || {});
+      return fetch(url, merged).then(function(r) { clearTimeout(tid); return r.json(); }, function(err) { clearTimeout(tid); throw err; });
+    }
+    return new Promise(function(resolve, reject) {
+      var done = false;
+      var tid2 = setTimeout(function() { if (!done) { done = true; reject(new Error('Hết thời gian kết nối máy chủ (12 giây).')); } }, ms);
+      fetch(url, Object.assign({ redirect: 'follow' }, opts || {}))
+        .then(function(r) { return r.json(); })
+        .then(function(j) { if (!done) { done = true; clearTimeout(tid2); resolve(j); } })
+        .catch(function(err) { if (!done) { done = true; clearTimeout(tid2); reject(err); } });
+    });
+  }
+
+  // 3. Bulletproof Student Login Wrapper for iOS (immediate loading state + clean paste + timeout + single fast server check)
+  var _v1386LoginBusy = false;
+  if (typeof window.v90SubmitStudentGateLogin === 'function') {
+    var _v1386PrevStuLogin = window.v90SubmitStudentGateLogin;
+    window.v90SubmitStudentGateLogin = async function() {
+      if (_v1386LoginBusy) return;
+      var uInp = document.getElementById('v90StuUser');
+      var pInp = document.getElementById('v90StuPass');
+      var errEl = document.getElementById('v90StuErr');
+      var btn = document.querySelector('#v972StuLoginForm button[type="submit"]');
+
+      if (uInp) uInp.value = _cleanIosInput(uInp.value, false);
+      if (pInp) pInp.value = _cleanIosInput(pInp.value, true);
+
+      var rawU = uInp ? uInp.value : '';
+      var p = pInp ? pInp.value : '';
+      if (!rawU || !p) {
+        if (errEl) {
+          errEl.style.color = '#dc2626';
+          errEl.textContent = '⚠️ Em hãy nhập đầy đủ Tên đăng nhập và Mật khẩu lớp!';
+        }
+        return;
+      }
+
+      _v1386LoginBusy = true;
+      var origBtnHtml = btn ? btn.innerHTML : '🚀 Đăng nhập vào Cổng Học sinh';
+      if (btn) {
+        btn.disabled = true;
+        btn.innerHTML = '⏳ Đang đăng nhập vào Cổng Học sinh...';
+      }
+      if (errEl) {
+        errEl.style.color = '#0f766e';
+        errEl.textContent = '🔄 Đang xác thực tài khoản học sinh...';
+      }
+
+      try {
+        // Pre-verify server quickly with 12s timeout when user is not yet cached locally on this iPhone!
+        var uNorm = (typeof v124NormUsername === 'function')
+          ? v124NormUsername(rawU)
+          : String(rawU || '').trim().toLowerCase().replace(/[^a-z0-9._-]/g, '');
+        var h = (typeof sha256HexV80 === 'function') ? await sha256HexV80(p) : '';
+        var hasLocal = (STATE && Array.isArray(STATE.students)) && STATE.students.some(function(s) {
+          return s && String(s.username || '').trim().toLowerCase() === uNorm &&
+            ((s.passwordHash && h && String(s.passwordHash).toLowerCase() === h.toLowerCase()) || (s.password !== undefined && String(s.password) === p));
+        });
+        var gasUrl = (typeof v90ResolveGasUrl === 'function') ? v90ResolveGasUrl() : '';
+        if (!hasLocal && gasUrl && uNorm && h) {
+          try {
+            var j = await _fetchJsonTimeout(gasUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify({ action: 'student_auth_login', username: uNorm, passHash: h })
+            }, 12000);
+            if (j && j.droppedOut) {
+              if (errEl) { errEl.style.color = '#dc2626'; errEl.textContent = j.error || '⛔ Tài khoản học sinh đã bị khóa.'; }
+              return;
+            }
+            if (j && j.ok && j.student) {
+              STATE.students = Array.isArray(STATE.students) ? STATE.students : [];
+              var existIdx = STATE.students.findIndex(function(x) { return x && String(x.username || '').toLowerCase() === uNorm; });
+              var stObj = Object.assign({ id: 'stu_' + Date.now(), scores: {} }, j.student, { passwordHash: h });
+              if (existIdx >= 0) STATE.students[existIdx] = Object.assign({}, STATE.students[existIdx], stObj);
+              else STATE.students.push(stObj);
+              try { if (typeof saveState === 'function') saveState(); } catch (eS) {}
+            } else if (j && j.ok === false && j.error) {
+              if (errEl) { errEl.style.color = '#dc2626'; errEl.textContent = '❌ ' + j.error; }
+              return;
+            }
+          } catch (netErr) {
+            if (errEl) {
+              errEl.style.color = '#dc2626';
+              errEl.textContent = '⚠️ Mạng chậm hoặc Zalo chặn kết nối — em thử bấm lại hoặc chạm dấu (•••) góc trên phải chọn "Mở bằng Safari"!';
+            }
+            return;
+          }
+        }
+
+        if (errEl) errEl.textContent = '';
+        await _v1386PrevStuLogin.apply(this, arguments);
+        if (errEl && errEl.textContent) errEl.style.color = '#dc2626';
+      } catch (e) {
+        if (errEl) {
+          errEl.style.color = '#dc2626';
+          errEl.textContent = '⚠️ Lỗi đăng nhập trên điện thoại: ' + (e && e.message ? e.message : String(e));
+        }
+      } finally {
+        _v1386LoginBusy = false;
+        if (btn) {
+          btn.disabled = false;
+          btn.innerHTML = origBtnHtml;
+        }
+      }
+    };
+    try { v90SubmitStudentGateLogin = window.v90SubmitStudentGateLogin; } catch (e) {}
+  }
+
+  // 4. Show helpful Safari tip ONLY when opened inside Zalo / Facebook / Messenger in-app WebView on iOS
+  function _injectIosInAppBannerIfNeeded() {
+    var ua = navigator.userAgent || '';
+    var isIos = /iPhone|iPad|iPod/i.test(ua);
+    var isInApp = /Zalo|FBAN|FBAV|Messenger|Line\/|MicroMessenger/i.test(ua) || (isIos && !/Safari\//i.test(ua));
+    if (!isIos || !isInApp) return;
+    var pane = document.getElementById('v90GatePaneStudent');
+    if (!pane || document.getElementById('v1386IosZaloTip')) return;
+    var tip = document.createElement('div');
+    tip.id = 'v1386IosZaloTip';
+    tip.className = 'v1386-ios-zalo-tip';
+    tip.innerHTML = '📱 <b>Mẹo cho máy iPhone mở từ Zalo:</b> Em vẫn đăng nhập làm bài được ngay tại đây. Nếu cần chụp ảnh bài Tự luận hoặc mạng Zalo chậm, chạm dấu <b>•••</b> góc trên phải → chọn <b>Mở bằng Safari</b> để chạy mượt nhất!';
+    pane.appendChild(tip);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', _injectIosInAppBannerIfNeeded);
+  } else {
+    setTimeout(_injectIosInAppBannerIfNeeded, 150);
   }
 })();
 </script>
